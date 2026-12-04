@@ -1,0 +1,6 @@
+1. First we will sort the list we have been given in numerically ascending order with respect to their element's values
+2. We will calculate two numbers to store
+3. the first number to store and later check, will be the 3rd to last element in the list multiplied by the 2nd to last and last element of the list
+4. the second number to store and later check, will be the 1st and second element in the list multiplied by each other and the last element of the list
+5. we will return whichever number is higher
+6 (the math does not matter, one of these two numbers will be the highest obtainable number we can reach by multiplying 3 different elements in the list)
