@@ -1,0 +1,12 @@
+1. we will first sort the list we have been given (in ascending order)
+2. we will create a variable to return when the function ends, it will either be 0 or 1 at the end of the program
+we will start it at 0 and change it to 1 later if we find a triangle which meets the outlined criteria.
+3. we will start a loop going from the first element of the list to the 3rd to last element, keeping note of our positon
+the number in the position we are checking will be saved as a short name like "i"
+4. We will see if the element at position i if added to the element one after it in the list is greater than the element 2 positions past i
+5. we will see if the elements 1 and 2 after i's position combined are greater than i
+6. we will see if element at position i added to the element 2 after it is greater than the element after i's position
+7. if all of these 3 most recent checks are  true, we have found a triangle and we will change the variable to the start to the number 1
+and we will return it
+8. given the nature of how we are looping, if it is not found that these conditions have all been met at any given point in the list the function will 
+end and return the variable from the start of the program which will be 0
