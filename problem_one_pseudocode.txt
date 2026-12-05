@@ -1,0 +1,10 @@
+1. First we check whether or not there are any elements in the array, if there are no elements in the array we will return a value of 0
+as there are no elements in the array to begin with so there cannot be any distinct elements
+2. After this we will create a variable where we will store the number of unique elements, we will initalize this value to be 1
+as there now must be 1 or more
+3. We will loop through the whole list and for each element in the list see if any of the elements before it are the same number
+if the an element before element i is the same as element i, we will end the for loop and move on to the next element in the list
+as this number is not unique.
+4. But if there are no prior duplicates, we will add a number to our distinct elements variable 
+which tracks the total number of unique elements
+5. Once we have repeated this process for each element in the list, we will return the number in the distinct elements variable
