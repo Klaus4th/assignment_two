@@ -1,4 +1,5 @@
 def solution(A):
+  A.sort()
   left = 0 
   # we start the left end of our check at the start of the list
   right = len(A) - 1 
