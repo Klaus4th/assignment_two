@@ -1,11 +1,11 @@
 def solution(A):
     N = len(A)
-    distinct_element = 1
+    
   # because we will immediately check if there are any elements in the array, if there are elements there will be at least one element.
     if N == 0:
         return 0
       # if there are no elements in the array, you know that there are no distinct or unique elements so yeah
-
+    distinct_element = 1
     for i in range(1, N):
       # we will loop through the whole list and for each element in the list see if any of the elements before it are the same number
       # if there are no prior duplicates, we will add a number to our distinct_element variable which tracks the total number of unique elements
