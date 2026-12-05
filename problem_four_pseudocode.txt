@@ -1,0 +1,8 @@
+1. First we sort the list, numerically ascending my element value. This will leave us with a list
+with the lowest numbers on the left and the largest numbers on the right.
+2. Now we will make two variables, one for the first element in the list on the left, and one for the last element on the right
+3. We will make a variable to count how many unique disctinct values we've found. 
+4. We will take the absolute value of the element on the left and right and whichever is greater will be set to the current value to hold
+5. If the right value is currently larger than the left value, we will move the right side one element more to the right.
+6. If the left value is currently larger than the right value, we will move the left side one element to the left.
+7. We will repeat this process from 5 and 6 until the right and left spot in the list are the same, and at the end we will return the count
